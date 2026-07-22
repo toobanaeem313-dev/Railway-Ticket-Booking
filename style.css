@@ -1,0 +1,27 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+    
+}
+.container{
+    border: 1px solid black;
+    min-height: 550px;
+    padding: 20px;
+    border-radius: 8px ;
+    box-shadow: 0px 8px 20px;
+
+}
+#btn{
+    background-color: rgb(21, 155, 21);
+    color: white;
+    width: 200px;
+    height: 40px;
+    border-radius: 8px;
+}
+#btn:hover{
+    background-color:darkgreen ;
+    cursor: pointer;
+}
